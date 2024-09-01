@@ -1,1 +1,80 @@
-Welcome to the gastocerto wiki!
+## Sumário
+
+[1. Introdução](#introdução)
+
+[2. Oportunidade percebida](#oportunidade-percebida)
+
+[3. Justificativa](#justificativa)
+
+[4. Descrição do Produto](#desciracao-do-produto)
+
+[5. Clientes, Usuários e Demais Envolvidos](#clientes,-usuários-e-demais-envolvidos)
+
+[6. Critérios de Qualidade](#critérios-e-qualidade)
+
+[7. Diagrama de Caso de Uso](#)
+
+[8. Referências](#referências)
+
+## <bolder> 1. Introdução </bolder> 
+O presente documento apresentará uma visão geral do desenvolvimento do CustoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento de sua renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade financeira. 
+
+## 2. Oportunidade percebida 
+Sabe-se que a responsabilidade financeira é uma vertente que requer atenção e deve ser introduzida em todas classes e grupos sociais. Entretanto, infelizmente esse cenário não é uma realidade no país: uma pesquisa recente do [Datafolha](https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/) revela que 67% dos trabalhadores brasileiros não possuem reserva financeira, o que limita suas opções em possíveis situações emergenciais, e por sua vez, os mantém desprotegidos a frente de adversidades financeiras. 
+
+Diante disso, é possível mapear diversos hábitos que corroboram com o atual cenário, dentre eles: ausência de planejamento e descontrole financeiro, dificuldade de gerenciamento e consumismo. Dessa maneira, consideramos o desenvolvimento de um sistema gerenciador de finanças como contribuidor para a mitigação da problemática do descontrole financeiro no Brasil. 
+
+## 3. Justificativa
+Ao considerar os fatores préviamente mencionados, torna-se notório que a raíz do problema se trata de hábitos alimentados por gerações, seja pela ausência da inserção de educação financeira nas escolas, como mostra a [pesquisa do Instituto XP e da Nova Escola](https://valorinveste.globo.com/educacao-financeira/noticia/2023/06/06/maioria-dos-professores-sente-falta-de-formacao-em-educacao-financeira.ghtml), somente 23% dos professores introduzem educação financeira no contexto das aulas. Portanto, o sistema tem o objetivo de auxiliar no desenvolvimento de responsabilidade financeira e olhar estratégico, mapeamento de gastos e percepção crítica de todos os setores com gastos disponibilizados pelo usuário através dos seguintes pontos: 
+
+•	Centralização de todas as transações, reunindo-as em uma plataforma que pode ser visualizada de forma clara e completa com as finanças;
+
+•	Auxílio na identificação de oportunidades de economia e estratégias coerentes com dados precisos e atualizados diante do montante disponibilizado;
+
+•	Criação de orçamentos e acompanhamento de metas financeiras;
+
+•	Oferecer informações e recursos extras de forma simples e didática sobre decisões vantajosas financeiramente.
+
+## 4. Descrição do Produto
+O software proposto será uma aplicação web com disponibilidade _mobile_ e _desktop_ para controle de despesas pessoais, sendo necessário, em primeiro momento, a realização de um cadastro para utilizar quaisquer recursos disponibilizados. Em sequência, as seguintes funcionalidades serão permitidas:
+
+•	Cadastro manual das despesas do indivíduo.
+
+•	Criação de categorias definidas pelo usuário, como alimentação, transporte, luz, entre outras.
+
+•	Definição de limite de gastos por categoria e monitoramento do desempenho financeiro.
+
+•	Geração de gráficos e relatórios detalhados para a visualização dos principais gastos e oportunidades de economia.
+
+•	Estabelecimento de metas financeiras e o acompanhamento do progresso do usuário.
+
+•	Compartilhamento de conteúdos extras, por exemplo: apresentação de novas formas de investimento.
+
+## 5. Clientes, Usuários e Demais Envolvidos
+
+•	Clientes: Bancos de investimento, patrocinadores e clientes finais (usuário).
+
+•	Usuários: Gama de indivíduos que deseja obter controle financeiro ou organizar despesas. 
+
+•	Demais Envolvidos: Desenvolvedores, designers, testadores, equipe de marketing e suporte técnico serão _stakeholders_ no processo de desenvolvimento e manutenção do _software_.
+
+## 6. Critérios de Qualidade
+O desenvolvimento do software será guiado pelos seguintes critérios de qualidade:
+•	Interface intuítiva, clara e organizada para facilitar o uso por diferentes perfis de usuários.
+
+•	Proteção das informações financeiras dos usuários através de medidas de segurança robustas.
+
+•	Cálculos e relatórios gerados pelo software devem ser exatos e confiáveis.
+
+•	O software deve ser rápido e responsivo, mesmo ao lidar com grandes volumes de dados.
+
+•	A plataforma deve ser capaz de suportar um número crescente de usuários e transações sem comprometer a performance.
+
+## 7. Diagrama de Caso de Uso 
+
+## 8. Referências
+DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/>. Acesso em: 31 de ago. de 2024.
+
+MAIORIA dos professores sente falta de formação em educação financeira. **Valor Investe**, São Paulo, 6 de jun. de 2023. Disponível em: <https://valorinveste.globo.com/educacao-financeira/noticia/2023/06/06/maioria-dos-professores-sente-falta-de-formacao-em-educacao-financeira.ghtml>. Acesso em: 31 de ago. de 2024. 
+
+
