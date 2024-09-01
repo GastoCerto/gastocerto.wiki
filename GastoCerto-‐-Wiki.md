@@ -1,6 +1,6 @@
 ## Sumário
 
-[1. Introdução](#introdução)
+[1. Introdução](#1.introdução)
 
 [2. Oportunidade percebida](#oportunidade-percebida)
 
@@ -16,7 +16,7 @@
 
 [8. Referências](#referências)
 
-## <bolder> 1. Introdução </bolder> 
+## 1. Introdução 
 O presente documento apresentará uma visão geral do desenvolvimento do CustoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento de sua renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade financeira. 
 
 ## 2. Oportunidade percebida 
