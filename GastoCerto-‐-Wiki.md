@@ -6,26 +6,26 @@
 
 [3. Justificativa](#justificativa)
 
-[4. Descrição do Produto](#desciracao-do-produto)
+[4. Descrição do Produto](#descricao-do-produto)
 
-[5. Clientes, Usuários e Demais Envolvidos](#clientes,-usuários-e-demais-envolvidos)
+[5. Clientes, Usuários e Demais Envolvidos](#clientes)
 
-[6. Critérios de Qualidade](#critérios-e-qualidade)
+[6. Critérios de Qualidade](#criterios)
 
-[7. Diagrama de Caso de Uso](#)
+[7. Diagrama de Caso de Uso](#diagrama)
 
-[8. Referências](#referências)
+[8. Referências](#referencias)
 
-## 1. Introdução 
+<h1 id="introducao"> 1. Introdução </h1>
 O presente documento apresentará uma visão geral do desenvolvimento do CustoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento de sua renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade financeira. 
 
-## 2. Oportunidade percebida 
-Sabe-se que a responsabilidade financeira é uma vertente que requer atenção e deve ser introduzida em todas classes e grupos sociais. Entretanto, infelizmente esse cenário não é uma realidade no país: uma pesquisa recente do [Datafolha](https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/) revela que 67% dos trabalhadores brasileiros não possuem reserva financeira, o que limita suas opções em possíveis situações emergenciais, e por sua vez, os mantém desprotegidos a frente de adversidades financeiras. 
+<h1 id="oportunidade-percebida"> 2. Oportunidade percebida </h1>
+Sabe-se que a responsabilidade financeira é uma vertente que requer atenção e deve ser introduzida em todas classes e grupos sociais. Entretanto, infelizmente esse cenário não é uma realidade no país: uma pesquisa recente do Datafolha revela que 67% dos trabalhadores brasileiros não possuem reserva financeira, o que limita suas opções em possíveis situações emergenciais, e por sua vez, os mantém desprotegidos a frente de adversidades financeiras. 
 
 Diante disso, é possível mapear diversos hábitos que corroboram com o atual cenário, dentre eles: ausência de planejamento e descontrole financeiro, dificuldade de gerenciamento e consumismo. Dessa maneira, consideramos o desenvolvimento de um sistema gerenciador de finanças como contribuidor para a mitigação da problemática do descontrole financeiro no Brasil. 
 
-## 3. Justificativa
-Ao considerar os fatores préviamente mencionados, torna-se notório que a raíz do problema se trata de hábitos alimentados por gerações, seja pela ausência da inserção de educação financeira nas escolas, como mostra a [pesquisa do Instituto XP e da Nova Escola](https://valorinveste.globo.com/educacao-financeira/noticia/2023/06/06/maioria-dos-professores-sente-falta-de-formacao-em-educacao-financeira.ghtml), somente 23% dos professores introduzem educação financeira no contexto das aulas. Portanto, o sistema tem o objetivo de auxiliar no desenvolvimento de responsabilidade financeira e olhar estratégico, mapeamento de gastos e percepção crítica de todos os setores com gastos disponibilizados pelo usuário através dos seguintes pontos: 
+<h1 id="justificativa"> 3. Justificativa </h1>
+Ao considerar os fatores préviamente mencionados, torna-se notório que a raíz do problema se trata de hábitos alimentados por gerações, seja pela ausência da inserção de educação financeira nas escolas, como mostra a pesquisa do Instituto XP e da Nova Escola, somente 23% dos professores introduzem educação financeira no contexto das aulas. Portanto, o sistema tem o objetivo de auxiliar no desenvolvimento de responsabilidade financeira e olhar estratégico, mapeamento de gastos e percepção crítica de todos os setores com gastos disponibilizados pelo usuário através dos seguintes pontos: 
 
 •	Centralização de todas as transações, reunindo-as em uma plataforma que pode ser visualizada de forma clara e completa com as finanças;
 
@@ -35,7 +35,7 @@ Ao considerar os fatores préviamente mencionados, torna-se notório que a raíz
 
 •	Oferecer informações e recursos extras de forma simples e didática sobre decisões vantajosas financeiramente.
 
-## 4. Descrição do Produto
+<h1 id="descricao-do-produto"> 4. Descrição do Produto </h1>
 O software proposto será uma aplicação web com disponibilidade _mobile_ e _desktop_ para controle de despesas pessoais, sendo necessário, em primeiro momento, a realização de um cadastro para utilizar quaisquer recursos disponibilizados. Em sequência, as seguintes funcionalidades serão permitidas:
 
 •	Cadastro manual das despesas do indivíduo.
@@ -50,7 +50,7 @@ O software proposto será uma aplicação web com disponibilidade _mobile_ e _de
 
 •	Compartilhamento de conteúdos extras, por exemplo: apresentação de novas formas de investimento.
 
-## 5. Clientes, Usuários e Demais Envolvidos
+<h1 id="clientes"> 5. Clientes, Usuários e Demais Envolvidos </h1>
 
 •	Clientes: Bancos de investimento, patrocinadores e clientes finais (usuário).
 
@@ -58,7 +58,7 @@ O software proposto será uma aplicação web com disponibilidade _mobile_ e _de
 
 •	Demais Envolvidos: Desenvolvedores, designers, testadores, equipe de marketing e suporte técnico serão _stakeholders_ no processo de desenvolvimento e manutenção do _software_.
 
-## 6. Critérios de Qualidade
+<h1 id="criterios"> 6. Critérios de Qualidade </h1>
 O desenvolvimento do software será guiado pelos seguintes critérios de qualidade:
 •	Interface intuítiva, clara e organizada para facilitar o uso por diferentes perfis de usuários.
 
@@ -70,9 +70,10 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 •	A plataforma deve ser capaz de suportar um número crescente de usuários e transações sem comprometer a performance.
 
-## 7. Diagrama de Caso de Uso 
+<h1 id="diagrama"> 7. Diagrama de Caso de Uso </h1> 
 
-## 8. Referências
+<h1 id="referencias"> 8. Referências </h1>
+
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/>. Acesso em: 31 de ago. de 2024.
 
 MAIORIA dos professores sente falta de formação em educação financeira. **Valor Investe**, São Paulo, 6 de jun. de 2023. Disponível em: <https://valorinveste.globo.com/educacao-financeira/noticia/2023/06/06/maioria-dos-professores-sente-falta-de-formacao-em-educacao-financeira.ghtml>. Acesso em: 31 de ago. de 2024. 
