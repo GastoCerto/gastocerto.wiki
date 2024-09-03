@@ -17,7 +17,7 @@
 [8. Referências](#referencias)
 
 <h1 id="introducao"> 1. Introdução </h1>
-O presente documento apresentará uma visão geral do desenvolvimento do GastoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento de sua renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade financeira. 
+O presente documento apresentará uma visão geral do desenvolvimento do GastoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento de sua renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade financeira.
 
 <h1 id="oportunidade-percebida"> 2. Oportunidade percebida </h1>
 Sabe-se que a responsabilidade financeira é uma vertente que requer atenção e deve ser introduzida em todas classes e grupos sociais. Entretanto, infelizmente esse cenário não é uma realidade no país: uma pesquisa recente do Datafolha revela que 67% dos trabalhadores brasileiros não possuem reserva financeira, o que limita suas opções em possíveis situações emergenciais, e por sua vez, os mantém desprotegidos a frente de adversidades financeiras. 
@@ -72,6 +72,7 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 •	A plataforma deve ser capaz de suportar um número crescente de usuários e transações sem comprometer a performance.
 
 <h1 id="diagrama"> 7. Diagrama de Caso de Uso </h1> 
+![gastocerto_diagrama](https://github.com/user-attachments/assets/3df1c9a2-2af5-4d4f-9ac6-7faf06e10809)
 
 <h1 id="referencias"> 8. Referências </h1>
 
