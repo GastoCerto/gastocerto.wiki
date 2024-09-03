@@ -72,7 +72,9 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 •	A plataforma deve ser capaz de suportar um número crescente de usuários e transações sem comprometer a performance.
 
 <h1 id="diagrama"> 7. Diagrama de Caso de Uso </h1> 
-![gastocerto_diagrama](https://github.com/user-attachments/assets/3df1c9a2-2af5-4d4f-9ac6-7faf06e10809)
+
+![Gastocerto drawio](https://github.com/user-attachments/assets/69d41919-2260-4921-bb6e-1e86a21d9ebb)
+
 
 <h1 id="referencias"> 8. Referências </h1>
 
