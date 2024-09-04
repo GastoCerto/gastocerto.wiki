@@ -73,8 +73,7 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 <h1 id="diagrama"> 7. Diagrama de Caso de Uso </h1> 
 
-![Gastocerto drawio](https://github.com/user-attachments/assets/69d41919-2260-4921-bb6e-1e86a21d9ebb)
-
+![image](https://github.com/user-attachments/assets/8510843b-e4f7-412a-a3e5-2190e37f5add)
 
 <h1 id="referencias"> 8. Referências </h1>
 
