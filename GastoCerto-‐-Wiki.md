@@ -73,8 +73,7 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 <h1 id="diagrama"> 7. Diagrama de Caso de Uso </h1> 
 
-![image](https://github.com/user-attachments/assets/891530dd-9069-4849-ad8b-3ebe03828480)
-
+![image](https://github.com/user-attachments/assets/da360a98-a1a0-4ff8-8d84-bae4eee76aae)
 
 <h3 id="diagrama"> Especificação de Caso de Uso:</h3> 
 
