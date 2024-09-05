@@ -72,11 +72,18 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 •	A plataforma deve ser capaz de suportar um número crescente de usuários e transações sem comprometer a performance.
 
 <h1 id="diagrama"> 7. Diagrama de Caso de Uso </h1> 
+![image](https://github.com/user-attachments/assets/891530dd-9069-4849-ad8b-3ebe03828480)
 
-![image](https://github.com/user-attachments/assets/8510843b-e4f7-412a-a3e5-2190e37f5add)
 
-<h3 id="diagrama"> Especificação de Caso de Uso </h3> 
+<h3 id="diagrama"> Especificação de Caso de Uso:</h3> 
 
+![image](https://github.com/user-attachments/assets/6fd0a970-16eb-4ba4-8b73-aee2b91b1320)
+
+![image](https://github.com/user-attachments/assets/5e8d3835-82ff-4bf0-863f-10e32a60fd39)
+
+![image](https://github.com/user-attachments/assets/8f10c59f-f51e-459c-8e3a-33293daddb55)
+
+![image](https://github.com/user-attachments/assets/4aeae071-163b-44ac-a646-58b77de017f5)
 
 <h1 id="referencias"> 8. Referências </h1>
 
