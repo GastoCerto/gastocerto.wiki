@@ -75,6 +75,9 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 ![image](https://github.com/user-attachments/assets/8510843b-e4f7-412a-a3e5-2190e37f5add)
 
+<h3 id="diagrama"> Especificação de Caso de Uso </h3> 
+![WhatsApp Image 2024-09-04 at 13 55 47](https://github.com/user-attachments/assets/87e6e26a-ce56-4f9a-84aa-971ebaf1e05f)
+
 <h1 id="referencias"> 8. Referências </h1>
 
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/>. Acesso em: 31 de ago. de 2024.
