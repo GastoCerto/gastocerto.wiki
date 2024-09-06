@@ -85,6 +85,22 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 ![image](https://github.com/user-attachments/assets/4aeae071-163b-44ac-a646-58b77de017f5)
 
+<h3 id="diagrama"> Casos de Uso Resumidos:</h3> 
+
+Realizar Login: O login é o processo pelo qual um usuário autenticado acessa o sistema usando suas credenciais cadastradas. Para realizar o login, o usuário deve inserir seu nome de usuário e senha na tela de login. O sistema verifica as credenciais fornecidas e, se forem corretas, concede acesso ao usuário. Caso contrário, exibe uma mensagem de erro e permite que o usuário tente novamente.
+
+Criar Categorias: O recurso de criar categorias permite ao usuário definir e organizar suas despesas de maneira mais estruturada. O usuário pode criar categorias personalizadas, como "Alimentação", "Transporte" ou "Lazer", e atribuir essas categorias às despesas registradas.
+
+Cadastrar Despesas: Esse caso de uso permite ao usuário registrar novas despesas no sistema. O usuário deve fornecer detalhes da despesa, como o valor gasto, a data em que a despesa foi realizada e a categoria à qual a despesa pertence. Após o preenchimento desses dados, o sistema salva a despesa e a inclui nas análises financeiras do usuário. 
+
+Receber Gráficos e Relatórios: O sistema oferece a funcionalidade de gerar e fornecer relatórios detalhados sobre as despesas e outras métricas financeiras. O usuário pode solicitar relatórios periódicos, como mensal ou anual, ou personalizar os relatórios com base em critérios específicos. O sistema também oferece gráficos que representam visualmente as despesas e outras informações financeiras. Esses gráficos podem incluir gráficos de barras, setores ou linhas, e ajudam o usuário a visualizar e compreender suas finanças de forma intuitiva.
+
+
+Receber Estratégias: A funcionalidade de receber estratégias oferece recomendações personalizadas para ajudar o usuário a gerenciar melhor suas finanças. Baseadas em dados sobre os hábitos de gasto e objetivos financeiros do usuário, essas estratégias podem incluir dicas de economia, sugestões para redução de gastos e planos para alcançar metas financeiras. 
+
+Receber Conteúdo Extra: O sistema fornece acesso a conteúdo extra, como artigos, tutoriais e guias, que são projetados para educar e informar o usuário sobre gestão financeira. Esse conteúdo pode incluir dicas sobre orçamento, investimentos e economia, oferecendo ao usuário informações adicionais que podem ser úteis para aprimorar seu conhecimento financeiro e suas habilidades de gestão. 
+
+
 <h1 id="referencias"> 8. Referências </h1>
 
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/>. Acesso em: 31 de ago. de 2024.
