@@ -80,7 +80,7 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 <img src="https://github.com/user-attachments/assets/dae2317d-7d1c-4c33-ace5-f3015a7f90f7" width="600" heigth="500"/>
 
 
-<h3 id="especificacao-casos-de-uso"> 8. Especificação dos Caso de Uso:</h3> 
+<h1 id="especificacao-casos-de-uso"> 8. Especificação dos Caso de Uso:</h1> 
 
 ![image](https://github.com/user-attachments/assets/6fd0a970-16eb-4ba4-8b73-aee2b91b1320)
 
@@ -90,7 +90,7 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 ![image](https://github.com/user-attachments/assets/4aeae071-163b-44ac-a646-58b77de017f5)
 
-<h3 id="casos-de-uso-resumo"> 9. Resumo dos Casos de Uso:</h3> 
+<h1 id="casos-de-uso-resumo"> 9. Resumo dos Casos de Uso:</h1> 
 
 * Realizar Cadastro: Processo em que um usuário deverá cadastrar suas credenciais para acessar o sistema e realizar todas as ações disponíveis neste.
 
