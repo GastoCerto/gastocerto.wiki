@@ -203,6 +203,7 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 <img src="https://github.com/user-attachments/assets/413a798f-aace-4ae3-afff-3e825bb4da69" width="300" heigth="400"/>
 
 • Tela de Estratégias: Tem o objetivo de incentivar o usuário a economizar e investir seu dinheiro com base em conteúdos informativos e vídeos. 
+
 <img src="https://github.com/user-attachments/assets/41aaeaa3-117f-49dc-be44-32def4545506" width="300" heigth="400"/>
 
 
