@@ -283,6 +283,12 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 <img src="https://github.com/user-attachments/assets/41aaeaa3-117f-49dc-be44-32def4545506" width="300" heigth="400"/>
 
 
+<h2> Visão geral: </h2>
+
+![GastoCerto (1)](https://github.com/user-attachments/assets/7293f989-35e7-4374-8fb1-74d78ad6cbc2)
+
+[CLique para acessar no Figma](https://www.figma.com/design/IQNBWrYU5nb5FZN5LUPm1L/GastoCerto?node-id=0-1&t=crhTuhGNe9JaIUIC-1 ) 
+
 <h1 id="referencias">13. Referências </h1>
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/ >. Acesso em: 31 de ago. de 2024.
 
