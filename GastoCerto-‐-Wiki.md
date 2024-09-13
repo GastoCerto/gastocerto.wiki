@@ -1,5 +1,7 @@
 ## Sumário
 
+> TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
+
 [1. Introdução](#introducao)
 
 [2. Oportunidade percebida](#oportunidade-percebida)
@@ -18,7 +20,22 @@
 
 [9. Resumo dos Casos de Uso](#casos-de-uso-resumo)
 
-[10. Referências](#referencias)
+>  TG2 - Modelagem de negócio e prototipação
+
+[10. Diagrama de Classe](#diagrama-classe)
+
+[11.  Modelagem de Domínio](#padroes-analise)
+
+  [11. 1.  Padrões de Análise na Modelagem](#padroes-analise)
+
+  [11. 2.  Análise das Classes e Atributos](#analise-classes)
+
+  [11. 3.  Análise dos Relacionamentos](#analise-relacionamentos)
+ 
+[12. Prototipação](#prototipo)
+
+
+[13. Referências](#referencias)
 
 <h1 id="introducao"> 1. Introdução </h1>
 O presente documento apresentará uma visão geral do desenvolvimento do GastoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento da renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade econômica.
@@ -106,10 +123,55 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 * Receber Conteúdo Extra: O sistema fornece acesso a conteúdo extra, como artigos, tutoriais e guias, que são projetados para educar e informar o usuário sobre gestão financeira. Esse conteúdo pode incluir dicas sobre orçamento, investimentos e economia, oferecendo ao usuário informações adicionais que podem ser úteis para aprimorar seu conhecimento financeiro e suas habilidades de gestão. 
 
+<h1 id="diagrama-classe"> 10. Diagrama de Classe </h1>
 
-<h1 id="referencias"> 10. Referências </h1>
+<img src= "https://github.com/user-attachments/assets/73b08115-2b70-4793-82f5-fc3df9defcee" width="900" heigth="700" />
 
-DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/>. Acesso em: 31 de ago. de 2024.
+<h1 id="introducao"> 11. Modelagem de Domínio </h1>
+Esta passagem tem como objetivo analisar o diagrama de classe através da aplicação de padrões de análise, o estudo busca desvendar a estrutura interna do sistema, identificando suas principais componentes (classes), suas características (atributos) e como elas se relacionam entre si. A análise também explora os fundamentos teóricos da modelagem e demonstrará como os casos de uso, que representam as interações do usuário com o sistema, influenciaram a definição das classes e seus relacionamentos.
+
+<h2 id="padroes-analise"> 11.1. Padrões de Análise na Modelagem </h2>
+
+Para criar o modelo de domínio, utilizamos três principais padrões de análise:
+
+1.	Listas de Categorias: Usamos listas de categorias para organizar os conceitos em uma estrutura hierárquica, facilitando a identificação das classes principais. No diagrama, as classes Usuario, Despesa e Categoria foram definidas como categorias principais no contexto de gerenciamento de despesas. A classe GraficoRelatorio surgiu como uma categoria para representar visualmente os dados.
+
+2.	Análise de Frases Nominais: Analisamos frases nominais retiradas dos casos de uso e requisitos para identificar os substantivos que poderiam representar classes. Por exemplo, termos como "cadastrar uma despesa", "criar uma categoria" e "gerar um relatório" ajudaram a definir as classes Despesa, Categoria e GraficoRelatorio. O diagrama reflete essas análises, com as classes representando os elementos descritos nas frases dos casos de uso.
+
+3.	Reuso ou Modificação de Modelos Existentes: Adaptamos modelos de sistemas de contabilidade ou gestão financeira para o contexto específico do gerenciamento de despesas pessoais. Esse reuso não só acelerou o processo de modelagem, mas também assegurou que o diagrama estivesse alinhado com boas práticas estabelecidas.
+
+<h2 id="analise-classes"> 11.2 Análise das Classes e Atributos </h2>
+
+•	 Usuário: A classe Usuario é fundamental para a interação com o sistema. Com atributos e métodos voltados para a identificação e autenticação, como realizarCadastro e realizarLogin, ela permite que o usuário se registre e acesse o sistema. Além disso, métodos como criarCategoria e cadastrarDespesa refletem o papel ativo do usuário na gestão de suas finanças.
+
+•	 Despesa: A classe Despesa lida com transações financeiras, incorporando atributos como valor, data e descrição. Incluímos métodos para atualizar e remover despesas, proporcionando flexibilidade na gestão das informações financeiras.
+
+•	 Categoria: A classe Categoria organiza despesas em grupos, facilitando a análise financeira. Métodos para atualizar e remover categorias garantem que o sistema possa ser ajustado conforme as necessidades do usuário.
+
+•	 GraficoRelatorio: A classe GraficoRelatorio é responsável pela criação de visualizações gráficas das despesas. Com uma variedade de atributos e métodos, ela permite a geração de diferentes tipos de gráficos e relatórios, tornando a análise dos dados mais intuitiva.
+
+•	 ConteudoExtra: A classe ConteudoExtra permite adicionar informações complementares aos gráficos e relatórios, como notas ou observações, ampliando a funcionalidade dos relatórios gerados.
+
+•	 Estratégia: A classe Estrategia sugere a aplicação de diferentes algoritmos para gerar gráficos e relatórios, oferecendo uma personalização avançada do sistema conforme as necessidades do usuário.
+
+<h2 id="analise-relacionamentos"> 11.3 Análise dos Relacionamentos </h2>
+
+Os relacionamentos entre as classes refletem a dinâmica do sistema:
+
+•	Usuario-Despesa: Um usuário pode cadastrar várias despesas, estabelecendo uma relação de um-para-muitos.
+
+•	Usuario-Categoria: Um usuário pode criar várias categorias, também com uma relação de um-para-muitos.
+
+•	Despesa-Categoria: Cada despesa pertence a uma única categoria, criando uma relação de muitos-para-um.
+
+•	Usuario-GraficoRelatorio: Um usuário pode receber vários gráficos e relatórios, indicando uma relação de um-para-muitos.
+
+•	Usuario-Estratégia: Um usuário pode receber várias estratégias, o que configura uma relação de um-para-muitos.
+
+
+<h1 id="referencias">13. Referências </h1>
+DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/ >. Acesso em: 31 de ago. de 2024.
+
 
 MAIORIA dos professores sente falta de formação em educação financeira. **Valor Investe**, São Paulo, 6 de jun. de 2023. Disponível em: <https://valorinveste.globo.com/educacao-financeira/noticia/2023/06/06/maioria-dos-professores-sente-falta-de-formacao-em-educacao-financeira.ghtml>. Acesso em: 31 de ago. de 2024. 
 
