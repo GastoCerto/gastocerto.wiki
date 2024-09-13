@@ -168,6 +168,37 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 
 •	Usuario-Estratégia: Um usuário pode receber várias estratégias, o que configura uma relação de um-para-muitos.
 
+<h1 id="prototipo">13. Prototipação</h1>
+
+• Tela Inicial: Direciona o usuário para a realização de login ou cadastro. 
+
+<img src="https://github.com/user-attachments/assets/6628b75b-10ee-45d6-b0d9-b932db1e9a85" width="300" heigth="400"/> 
+
+
+• Tela de Cadastro: O usuário deverá inserir suas credências para acessar o sistema.
+
+<img src="https://github.com/user-attachments/assets/2df9a4be-d5cc-4a3b-9c0f-a80838dd8416" width="300" heigth="400"/> 
+
+• Tela de Login: O usuário deverá inserir suas credências para acessar o sistema se estiver cadastrado, caso contrário, será redirecionado para a tela inicial. 
+
+<img src="https://github.com/user-attachments/assets/23e629ad-03bd-45a7-bd31-6cb27c18667b" width="300" heigth="400"/>
+
+• Tela Home: O usuário tem uma visão de quanto há em saldo e o quanto economizou até o momento. Além disso, pode visualizar o gráfico de despesas e navegar para as principais features, como: Cadastrar despesas, Estratégias, Relatórios e Visualizar despesas.
+
+<img src="https://github.com/user-attachments/assets/d3670b25-72ad-42c2-b322-fbf8dc20f5e8" width="300" heigth="400"/>
+
+• Criar Categoria: Criação de uma categoria para setorizar economias. 
+
+<img src="https://github.com/user-attachments/assets/776cb7d4-3239-4175-87cf-87651241440d" width="300" heigth="400"/>
+
+• Visualizar Categorias: Visualização das categorias criadas e a quantia de dinheiro direcianada a ela, o usuário também pode excluí-las se desejar. 
+
+<img src="https://github.com/user-attachments/assets/f59a8563-9f48-417a-9385-58f3abd9381f" width="300" heigth="400"/>
+
+• Cadastro de Despesas: 
+
+<img src="https://github.com/user-attachments/assets/0d0348b6-2c49-42c3-b70d-06b0f7259f56" width="300" heigth="400"/>
+
 
 <h1 id="referencias">13. Referências </h1>
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/ >. Acesso em: 31 de ago. de 2024.
