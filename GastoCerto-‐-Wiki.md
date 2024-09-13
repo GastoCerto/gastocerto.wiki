@@ -170,37 +170,95 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 
 <h1 id="prototipo">13. Prototipação</h1>
 
-• Tela Inicial: Direciona o usuário para a realização de login ou cadastro. 
+• Tela Inicial: Tem o objetivo de direcionar o usuário para a realização de login ou cadastro, contendo dois botões principais para possibilitar o direcionamento. 
 
 <img src="https://github.com/user-attachments/assets/6628b75b-10ee-45d6-b0d9-b932db1e9a85" width="300" heigth="400"/> 
 
 
-• Tela de Cadastro: O usuário deverá inserir suas credências para acessar o sistema.
+• Tela de Cadastro: Tem o objetivo de recolher as credenciais do usuário por meio da inserção de seus dados para que este tenha acesso ao sistema.
 
 <img src="https://github.com/user-attachments/assets/2df9a4be-d5cc-4a3b-9c0f-a80838dd8416" width="300" heigth="400"/> 
 
-• Tela de Login: O usuário deverá inserir suas credências para acessar o sistema se estiver cadastrado, caso contrário, será redirecionado para a tela inicial. 
+• Tela de Login: Tem o objetivo de validar o cadastro do usuário por meio da inserção do usuário e senha. Caso não sejam credenciais válidas, o usuário pode voltar para a Tela Inicial ou tentar recuperar sua senha através do botão "Recuperar senha". 
 
 <img src="https://github.com/user-attachments/assets/23e629ad-03bd-45a7-bd31-6cb27c18667b" width="300" heigth="400"/>
 
 • Tela Home: O usuário tem uma visão de quanto há em saldo e o quanto economizou até o momento. Além disso, pode visualizar o gráfico de despesas e navegar para as principais features, como: Cadastrar despesas, Estratégias, Relatórios e Visualizar despesas.
 
+**Elementos Principais:**
+
+●	Saldo do Usuário: Mostra o saldo financeiro atual do usuário.
+
+●	Valor Economizado: Apresenta o valor total economizado pelo usuário até o momento.
+
+●	Ícone de Notificação: Sugere a existência de um sistema de notificações, para alertar sobre gastos excessivos.
+
+●	Ícones de Funcionalidades: Representam as principais ações que o usuário pode realizar no aplicativo:
+
+Cadastrar Despesas: Acesso à tela para registrar novas despesas.
+
+Estratégias: Provavelmente oferece dicas, ferramentas ou planos para ajudar o usuário a alcançar seus objetivos financeiros.
+
+Relatórios: Permite visualizar gráficos e relatórios sobre as finanças do usuário.
+
+Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registradas.
+
+●	Gráfico de Despesas: Apresenta um gráfico visualizando a distribuição das despesas por categoria.
+
+●	Categoria das Despesas: Lista das categorias de gastos criadas pelo usuário.
+
+
 <img src="https://github.com/user-attachments/assets/d3670b25-72ad-42c2-b322-fbf8dc20f5e8" width="300" heigth="400"/>
 
 • Criar Categoria: Criação de uma categoria para setorizar economias. 
+
+**Elementos Principais:**
+
+●	Botão Voltar: Permite retornar à tela anterior.
+
+●	Título: Indica claramente a função da tela.
+
+●	Campo de Texto: Onde o usuário digita o nome da nova categoria.
+
+●	Botão Adicionar: Confirma a criação da nova categoria.
 
 <img src="https://github.com/user-attachments/assets/776cb7d4-3239-4175-87cf-87651241440d" width="300" heigth="400"/>
 
 • Visualizar Categorias: Visualização das categorias criadas e a quantia de dinheiro direcianada a ela, o usuário também pode excluí-las se desejar. 
 
+**Elementos Principais:**
+
+- Visualização da quantia atribuida a cada categoria. 
+
+- Botão de remover: permite que o usuário se desfaça de categorias que não fazem mais sentido ter.
+
 <img src="https://github.com/user-attachments/assets/f59a8563-9f48-417a-9385-58f3abd9381f" width="300" heigth="400"/>
 
 • Cadastro de Despesas: Registro de despesas e visualização de quanto há em cada categoria através de um gráfico. 
+
+**Elementos Principais:**
+
+-	Bem-vindo (Usuário): Personaliza a experiência do usuário e exibe o saldo atual.
+
+-	Campo de Categoria: Permite classificar as despesas (alimentação, transporte, etc.) para facilitar a análise.
+
+-	Campo de Data: Indica quando a despesa ocorreu para acompanhar o histórico de gastos.
+
+-	Campo de Valor: Define o valor monetário da despesa
+
+-	Campo de Descrição: Permite adicionar detalhes sobre a despesa para melhor identificação
+
+-	Botão de Adição (+): Facilita o registro de novas despesas.
+
+-	Gráfico de Despesas: Visualiza a distribuição das despesas por categoria, permitindo identificar os maiores gastos.
+
+-	Categoria das Despesas: Lista as categorias utilizadas para facilitar a filtragem.
+
 <img src="https://github.com/user-attachments/assets/0d0348b6-2c49-42c3-b70d-06b0f7259f56" width="300" heigth="400"/>
 
 ● Tela de relatórios: Objetivo de visualizar as segmentações de cada categoria com base no período e economias geradas até o momento, possibilitando que o usuário exporte os gráficos em pdf ou no formato desejado. 
 
-●	Elementos Principais:
+**Elementos Principais:**
 
 -	Sumário: Apresenta um resumo geral das finanças, como o saldo total e talvez indicadores de desempenho.
 
@@ -212,7 +270,7 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 
 ● Tela de Estratégias: Tem o objetivo de incentivar o usuário a economizar e investir seu dinheiro com base em conteúdos informativos e vídeos. 
 
-●	Elementos Principais:
+**Elementos Principais:**
 
 -	Dicas de Economia: Sugestões práticas para reduzir gastos e aumentar a poupança.
 
