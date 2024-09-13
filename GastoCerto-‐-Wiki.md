@@ -195,9 +195,15 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 
 <img src="https://github.com/user-attachments/assets/f59a8563-9f48-417a-9385-58f3abd9381f" width="300" heigth="400"/>
 
-• Cadastro de Despesas: 
-
+• Cadastro de Despesas: Registro de despesas e visualização de quanto há em cada categoria através de um gráfico. 
 <img src="https://github.com/user-attachments/assets/0d0348b6-2c49-42c3-b70d-06b0f7259f56" width="300" heigth="400"/>
+
+• Tela de relatórios: Objetivo de visualizar as segmentações de cada categoria com base no período e economias geradas até o momento, possibilitando que o usuário exporte os gráficos em pdf ou no formato desejado. 
+
+<img src="https://github.com/user-attachments/assets/413a798f-aace-4ae3-afff-3e825bb4da69" width="300" heigth="400"/>
+
+• Tela de Estratégias: Tem o objetivo de incentivar o usuário a economizar e investir seu dinheiro com base em conteúdos informativos e vídeos. 
+<img src="https://github.com/user-attachments/assets/41aaeaa3-117f-49dc-be44-32def4545506" width="300" heigth="400"/>
 
 
 <h1 id="referencias">13. Referências </h1>
