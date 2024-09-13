@@ -198,11 +198,29 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 • Cadastro de Despesas: Registro de despesas e visualização de quanto há em cada categoria através de um gráfico. 
 <img src="https://github.com/user-attachments/assets/0d0348b6-2c49-42c3-b70d-06b0f7259f56" width="300" heigth="400"/>
 
-• Tela de relatórios: Objetivo de visualizar as segmentações de cada categoria com base no período e economias geradas até o momento, possibilitando que o usuário exporte os gráficos em pdf ou no formato desejado. 
+● Tela de relatórios: Objetivo de visualizar as segmentações de cada categoria com base no período e economias geradas até o momento, possibilitando que o usuário exporte os gráficos em pdf ou no formato desejado. 
+
+●	Elementos Principais:
+
+-	Sumário: Apresenta um resumo geral das finanças, como o saldo total e talvez indicadores de desempenho.
+
+-	Gráficos: Visualizam dados financeiros de forma clara e concisa, como o histórico de gastos por mês ou a distribuição das despesas por categoria em um determinado período.
+
+-	Filtros de Período: Permitem personalizar os relatórios, analisando dados de períodos específicos (dia, semana, mês, ano).
 
 <img src="https://github.com/user-attachments/assets/413a798f-aace-4ae3-afff-3e825bb4da69" width="300" heigth="400"/>
 
-• Tela de Estratégias: Tem o objetivo de incentivar o usuário a economizar e investir seu dinheiro com base em conteúdos informativos e vídeos. 
+● Tela de Estratégias: Tem o objetivo de incentivar o usuário a economizar e investir seu dinheiro com base em conteúdos informativos e vídeos. 
+
+●	Elementos Principais:
+
+-	Dicas de Economia: Sugestões práticas para reduzir gastos e aumentar a poupança.
+
+-	Metas Financeiras: Permite ao usuário definir e acompanhar metas, como economizar para uma viagem ou comprar um carro.
+
+-	Conteúdo Extra: Materiais adicionais, como artigos e vídeos, para aprofundar o conhecimento sobre finanças pessoais.
+
+-	Artigos e Vídeos: Acesso a conteúdos educacionais sobre diversos temas financeiros.
 
 <img src="https://github.com/user-attachments/assets/41aaeaa3-117f-49dc-be44-32def4545506" width="300" heigth="400"/>
 
