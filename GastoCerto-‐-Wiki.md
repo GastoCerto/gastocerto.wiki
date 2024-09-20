@@ -210,13 +210,13 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 
 ●	Ícones de Funcionalidades: Representam as principais ações que o usuário pode realizar no aplicativo:
 
-Cadastrar Despesas: Acesso à tela para registrar novas despesas.
+●       Cadastrar Despesas: Acesso à tela para registrar novas despesas.
 
-Estratégias: Provavelmente oferece dicas, ferramentas ou planos para ajudar o usuário a alcançar seus objetivos financeiros.
+●       Estratégias: Provavelmente oferece dicas, ferramentas ou planos para ajudar o usuário a alcançar seus objetivos financeiros.
 
-Relatórios: Permite visualizar gráficos e relatórios sobre as finanças do usuário.
+●       Relatórios: Permite visualizar gráficos e relatórios sobre as finanças do usuário.
 
-Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registradas.
+●       Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registradas.
 
 ●	Gráfico de Despesas: Apresenta um gráfico visualizando a distribuição das despesas por categoria.
 
