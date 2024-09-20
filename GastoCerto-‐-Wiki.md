@@ -307,7 +307,7 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 <h1 id="tg3-introducao"> 3. Requisitos e Regras de Negócio </h1>
 Este documento inclui requisitos funcionais, não funcionais e regras de negócio, com o propósito de assegurar que os requisitos e regras escolhidos para esse sistema atendam aos objetivos de oferecer uma solução eficiente para o gerenciamento e controle financeiro dos usuários.
 
-<h1 id="funcionais"> 3.1 Requisitos funcionais  </h1>
+<h1 id="funcionais"> 3. 1. Requisitos funcionais  </h1>
 
 **1. Realizar Cadastro**
 
@@ -357,7 +357,7 @@ Este documento inclui requisitos funcionais, não funcionais e regras de negóci
 
 * Notificar o usuário sobre mudanças importantes nas finanças.
 
-<h1 id="nao-funcionais"> 3.2 Requisitos Não Funcionais  </h1>
+<h1 id="nao-funcionais"> 3. 2. Requisitos Não Funcionais  </h1>
 Os requisitos não funcionais descrevem características do sistema que são essenciais para sua qualidade e operação, mas não são funcionalidades diretas:
 
 **1. Segurança**
