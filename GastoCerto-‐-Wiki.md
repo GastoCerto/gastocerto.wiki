@@ -40,7 +40,7 @@
 
 >  TG3 - Levantamento e especificação de requisitos
 
-[3.1 Introdução](#tg3-introducao)
+[3.1 Requisitos e Regras de Negócio](#tg3-introducao)
 
 [3. 1. 1. Requisitos Funcionais](#funcionais)
 
@@ -408,5 +408,6 @@ Os requisitos não funcionais descrevem como o sistema deve operar - caracterís
 <h1 id="referencias"> Referências </h1>
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/ >. Acesso em: 31 de ago. de 2024.
 
+<br/> 
 
 MAIORIA dos professores sente falta de formação em educação financeira. **Valor Investe**, São Paulo, 6 de jun. de 2023. Disponível em: <https://valorinveste.globo.com/educacao-financeira/noticia/2023/06/06/maioria-dos-professores-sente-falta-de-formacao-em-educacao-financeira.ghtml>. Acesso em: 31 de ago. de 2024. 
