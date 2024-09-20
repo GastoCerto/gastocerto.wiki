@@ -40,13 +40,13 @@
 
 >  TG3 - Levantamento e especificação de requisitos
 
-[3.1 Requisitos e Regras de Negócio](#tg3-introducao)
+[3. 1. Requisitos e Regras de Negócio](#tg3-introducao)
 
-[3. 1. 1. Requisitos Funcionais](#funcionais)
+[3. 2. Requisitos Funcionais](#funcionais)
 
-[3. 1. 2. Requisitos Não Funcionais](#nao-funcionais)
+[3. 3. Requisitos Não Funcionais](#nao-funcionais)
 
-[3. 2. Regras de Negócio](#regras-de-negocio)
+[3. 4. Regras de Negócio](#regras-de-negocio)
 
 <br/>
 
@@ -304,10 +304,10 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 
 [CLique para acessar no Figma](https://www.figma.com/design/IQNBWrYU5nb5FZN5LUPm1L/GastoCerto?node-id=0-1&t=crhTuhGNe9JaIUIC-1 ) 
 
-<h1 id="tg3-introducao"> 3. Requisitos e Regras de Negócio </h1>
+<h1 id="tg3-introducao"> 3. 1. Requisitos e Regras de Negócio </h1>
 Este documento inclui requisitos funcionais, não funcionais e regras de negócio, com o propósito de assegurar que os requisitos e regras escolhidos para esse sistema atendam aos objetivos de oferecer uma solução eficiente para o gerenciamento e controle financeiro dos usuários.
 
-<h1 id="funcionais"> 3. 1. Requisitos funcionais  </h1>
+<h1 id="funcionais"> 3. 2. Requisitos funcionais  </h1>
 Os requisitos funcionais são todos as necessidades e problemas que precisam ser atendidos e resolvidos através das ações que o sistema deverá realizar: 
 
 **1. Realizar Cadastro**
@@ -358,7 +358,7 @@ Os requisitos funcionais são todos as necessidades e problemas que precisam ser
 
 * Notificar o usuário sobre mudanças importantes nas finanças.
 
-<h1 id="nao-funcionais"> 3. 2. Requisitos Não Funcionais  </h1>
+<h1 id="nao-funcionais"> 3. 3. Requisitos Não Funcionais  </h1>
 Os requisitos não funcionais descrevem como o sistema deve operar - características essenciais para sua qualidade e operação, mas que não são funcionalidades diretas:
 
 **1. Segurança**
@@ -401,7 +401,7 @@ Os requisitos não funcionais descrevem como o sistema deve operar - caracterís
 
 * Deve haver um suporte técnico para monitorar possíveis falhas em produção.
 
-<h1 id="tg3-regras-de-negocio"> 3. 3. Regras de Negócio </h1>
+<h1 id="tg3-regras-de-negocio"> 3. 4. Regras de Negócio </h1>
 
 ![image](https://github.com/user-attachments/assets/da04131f-2c0f-45c9-b300-a17fd204ba51)
 
