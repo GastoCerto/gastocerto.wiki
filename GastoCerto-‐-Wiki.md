@@ -243,9 +243,9 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 
 **Elementos Principais:**
 
-- Visualização da quantia atribuida a cada categoria. 
+* Visualização da quantia atribuida a cada categoria. 
 
-- Botão de remover: permite que o usuário se desfaça de categorias que não fazem mais sentido ter.
+* Botão de remover: permite que o usuário se desfaça de categorias que não fazem mais sentido ter.
 
 <img src="https://github.com/user-attachments/assets/f59a8563-9f48-417a-9385-58f3abd9381f" width="300" heigth="400"/>
 
@@ -253,21 +253,21 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 
 **Elementos Principais:**
 
--	Bem-vindo (Usuário): Personaliza a experiência do usuário e exibe o saldo atual.
+*	Bem-vindo (Usuário): Personaliza a experiência do usuário e exibe o saldo atual.
 
--	Campo de Categoria: Permite classificar as despesas (alimentação, transporte, etc.) para facilitar a análise.
+*	Campo de Categoria: Permite classificar as despesas (alimentação, transporte, etc.) para facilitar a análise.
 
--	Campo de Data: Indica quando a despesa ocorreu para acompanhar o histórico de gastos.
+*	Campo de Data: Indica quando a despesa ocorreu para acompanhar o histórico de gastos.
 
--	Campo de Valor: Define o valor monetário da despesa
+*	Campo de Valor: Define o valor monetário da despesa
 
--	Campo de Descrição: Permite adicionar detalhes sobre a despesa para melhor identificação
+*	Campo de Descrição: Permite adicionar detalhes sobre a despesa para melhor identificação
 
--	Botão de Adição (+): Facilita o registro de novas despesas.
+*	Botão de Adição (+): Facilita o registro de novas despesas.
 
--	Gráfico de Despesas: Visualiza a distribuição das despesas por categoria, permitindo identificar os maiores gastos.
+*	Gráfico de Despesas: Visualiza a distribuição das despesas por categoria, permitindo identificar os maiores gastos.
 
--	Categoria das Despesas: Lista as categorias utilizadas para facilitar a filtragem.
+*	Categoria das Despesas: Lista as categorias utilizadas para facilitar a filtragem.
 
 <img src="https://github.com/user-attachments/assets/0d0348b6-2c49-42c3-b70d-06b0f7259f56" width="300" heigth="400"/>
 
@@ -275,11 +275,11 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 
 **Elementos Principais:**
 
--	Sumário: Apresenta um resumo geral das finanças, como o saldo total e talvez indicadores de desempenho.
+*	Sumário: Apresenta um resumo geral das finanças, como o saldo total e talvez indicadores de desempenho.
 
--	Gráficos: Visualizam dados financeiros de forma clara e concisa, como o histórico de gastos por mês ou a distribuição das despesas por categoria em um determinado período.
+*	Gráficos: Visualizam dados financeiros de forma clara e concisa, como o histórico de gastos por mês ou a distribuição das despesas por categoria em um determinado período.
 
--	Filtros de Período: Permitem personalizar os relatórios, analisando dados de períodos específicos (dia, semana, mês, ano).
+*	Filtros de Período: Permitem personalizar os relatórios, analisando dados de períodos específicos (dia, semana, mês, ano).
 
 <img src="https://github.com/user-attachments/assets/413a798f-aace-4ae3-afff-3e825bb4da69" width="300" heigth="400"/>
 
@@ -346,7 +346,7 @@ Os requisitos funcionais são todos as necessidades e problemas que precisam ser
 
 * O usuário deve ter a possibilidade de personalizar e filtrar os relatórios de acordo com critérios específicos (mensal, anual, por categoria, tipo de gráfico, etc).
 
-*6. *Receber Estratégias**
+**6. Receber Estratégias**
 
 * O sistema deve fornecer recomendações personalizadas para ajudar o usuário a gerenciar suas finanças, baseadas nos hábitos de gasto e objetivos financeiros, assim identificando desvios.
 
