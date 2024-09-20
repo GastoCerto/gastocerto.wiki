@@ -308,6 +308,7 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 Este documento inclui requisitos funcionais, não funcionais e regras de negócio, com o propósito de assegurar que os requisitos e regras escolhidos para esse sistema atendam aos objetivos de oferecer uma solução eficiente para o gerenciamento e controle financeiro dos usuários.
 
 <h1 id="funcionais"> 3. 1. Requisitos funcionais  </h1>
+Os requisitos funcionais são todos as necessidades e problemas que precisam ser atendidos e resolvidos através das ações que o sistema deverá realizar: 
 
 **1. Realizar Cadastro**
 
@@ -358,7 +359,7 @@ Este documento inclui requisitos funcionais, não funcionais e regras de negóci
 * Notificar o usuário sobre mudanças importantes nas finanças.
 
 <h1 id="nao-funcionais"> 3. 2. Requisitos Não Funcionais  </h1>
-Os requisitos não funcionais descrevem características do sistema que são essenciais para sua qualidade e operação, mas não são funcionalidades diretas:
+Os requisitos não funcionais descrevem como o sistema deve operar - características essenciais para sua qualidade e operação, mas que não são funcionalidades diretas:
 
 **1. Segurança**
 
@@ -402,10 +403,10 @@ Os requisitos não funcionais descrevem características do sistema que são ess
 
 <h1 id="tg3-regras-de-negocio"> 3. 3. Regras de Negócio </h1>
 
+![image](https://github.com/user-attachments/assets/da04131f-2c0f-45c9-b300-a17fd204ba51)
+
 <h1 id="referencias"> Referências </h1>
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/ >. Acesso em: 31 de ago. de 2024.
 
 
 MAIORIA dos professores sente falta de formação em educação financeira. **Valor Investe**, São Paulo, 6 de jun. de 2023. Disponível em: <https://valorinveste.globo.com/educacao-financeira/noticia/2023/06/06/maioria-dos-professores-sente-falta-de-formacao-em-educacao-financeira.ghtml>. Acesso em: 31 de ago. de 2024. 
-
-
