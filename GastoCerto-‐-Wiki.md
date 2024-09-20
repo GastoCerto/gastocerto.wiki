@@ -52,16 +52,16 @@
 
 [ Referências](#referencias)
 
-<h1 id="introducao"> 1. Introdução </h1>
+<h1 id="introducao"> 1. 1. Introdução </h1>
 O presente documento apresentará uma visão geral do desenvolvimento do GastoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento da renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade econômica.
 
-<h1 id="oportunidade-percebida"> 2. Oportunidade percebida </h1>
+<h1 id="oportunidade-percebida"> 1. 2. Oportunidade percebida </h1>
 Sabe-se que a responsabilidade financeira é uma vertente que requer atenção e deve ser introduzida em todas classes e grupos sociais. Entretanto, infelizmente esse cenário não é uma realidade predominante no país: uma pesquisa recente do Datafolha revela que 67% dos trabalhadores brasileiros não possuem reserva financeira, o que limita suas opções em possíveis situações emergenciais, e por sua vez, os mantém desprotegidos diante de adversidades econômicas. 
 <br/>
 <br/>
 Diante disso, foi possível mapear diversos hábitos que corroboram com o atual cenário, dentre eles: ausência de planejamento e descontrole financeiro, dificuldade de gerenciamento e consumismo. Dessa maneira, consideramos o desenvolvimento de um sistema gerenciador de finanças como contribuidor para a mitigação da problemática do descontrole financeiro no Brasil. 
 
-<h1 id="justificativa"> 3. Justificativa </h1>
+<h1 id="justificativa"> 1. 3. Justificativa </h1>
 Ao considerar os fatores préviamente mencionados, torna-se notório que a raíz do problema trata-se, principalmente da ausência de educação financeira nas escolas, um hábito alimentado por gerações, como mostra a pesquisa do Instituto XP e da Nova Escola: somente 23% dos professores introduzem educação financeira no contexto das aulas. Portanto, o sistema tem o objetivo de auxiliar no desenvolvimento de responsabilidade financeira e olhar estratégico, mapeamento de gastos e percepção crítica de todos os setores com gastos disponibilizados pelo usuário através dos seguintes pontos: 
 
 •	Centralização de todas as transações, reunindo-as em uma plataforma que pode ser visualizada de forma clara e completa com as finanças;
@@ -72,7 +72,7 @@ Ao considerar os fatores préviamente mencionados, torna-se notório que a raíz
 
 •	Oferecer informações e recursos extras de forma simples e didática sobre decisões vantajosas financeiramente.
 
-<h1 id="descricao-do-produto"> 4. Descrição do Produto </h1>
+<h1 id="descricao-do-produto"> 1. 4. Descrição do Produto </h1>
 O software proposto será uma aplicação web com disponibilidade _mobile_ e _desktop_ para controle de despesas pessoais, sendo necessário, em primeiro momento, a realização de um cadastro para utilizar quaisquer recursos disponibilizados. Em sequência, as seguintes funcionalidades serão permitidas:
 
 •	Cadastro manual das despesas do indivíduo.
@@ -87,7 +87,7 @@ O software proposto será uma aplicação web com disponibilidade _mobile_ e _de
 
 •	Compartilhamento de conteúdos extras, por exemplo: apresentação de novas formas de investimento.
 
-<h1 id="clientes"> 5. Clientes, Usuários e Demais Envolvidos </h1>
+<h1 id="clientes"> 1. 5. Clientes, Usuários e Demais Envolvidos </h1>
 
 •	Clientes: Bancos de investimento, patrocinadores e clientes finais (usuário).
 
@@ -95,7 +95,7 @@ O software proposto será uma aplicação web com disponibilidade _mobile_ e _de
 
 •	Demais Envolvidos: Desenvolvedores, designers, testadores, equipe de marketing e suporte técnico serão _stakeholders_ no processo de desenvolvimento e manutenção do _software_.
 
-<h1 id="criterios"> 6. Critérios de Qualidade </h1>
+<h1 id="criterios"> 1. 6. Critérios de Qualidade </h1>
 O desenvolvimento do software será guiado pelos seguintes critérios de qualidade:
 •	Interface intuítiva, clara e organizada para facilitar o uso por diferentes perfis de usuários.
 
@@ -107,12 +107,12 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 •	A plataforma deve ser capaz de suportar um número crescente de usuários e transações sem comprometer a performance.
 
-<h1 id="diagrama"> 7. Diagrama de Caso de Uso </h1> 
+<h1 id="diagrama"> 1. 7. Diagrama de Caso de Uso </h1> 
 
 <img src="https://github.com/user-attachments/assets/dae2317d-7d1c-4c33-ace5-f3015a7f90f7" width="600" heigth="500"/>
 
 
-<h1 id="especificacao-casos-de-uso"> 8. Especificação dos Caso de Uso:</h1> 
+<h1 id="especificacao-casos-de-uso"> 1. 8. Especificação dos Caso de Uso:</h1> 
 
 ![image](https://github.com/user-attachments/assets/6fd0a970-16eb-4ba4-8b73-aee2b91b1320)
 
@@ -122,7 +122,7 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 ![image](https://github.com/user-attachments/assets/4aeae071-163b-44ac-a646-58b77de017f5)
 
-<h1 id="casos-de-uso-resumo"> 9. Resumo dos Casos de Uso:</h1> 
+<h1 id="casos-de-uso-resumo"> 1. 9. Resumo dos Casos de Uso:</h1> 
 
 * Realizar Cadastro: Processo em que um usuário deverá cadastrar suas credenciais para acessar o sistema e realizar todas as ações disponíveis neste.
 
@@ -138,14 +138,14 @@ O desenvolvimento do software será guiado pelos seguintes critérios de qualida
 
 * Receber Conteúdo Extra: O sistema fornece acesso a conteúdo extra, como artigos, tutoriais e guias, que são projetados para educar e informar o usuário sobre gestão financeira. Esse conteúdo pode incluir dicas sobre orçamento, investimentos e economia, oferecendo ao usuário informações adicionais que podem ser úteis para aprimorar seu conhecimento financeiro e suas habilidades de gestão. 
 
-<h1 id="diagrama-classe"> 10. Diagrama de Classe </h1>
+<h1 id="diagrama-classe"> 2. 1. Diagrama de Classe </h1>
 
 <img src= "https://github.com/user-attachments/assets/73b08115-2b70-4793-82f5-fc3df9defcee" width="900" heigth="700" />
 
-<h1 id="introducao"> 11. Modelagem de Domínio </h1>
+<h1 id="introducao"> 2. 2. Modelagem de Domínio </h1>
 Esta passagem tem como objetivo analisar o diagrama de classe através da aplicação de padrões de análise, o estudo busca desvendar a estrutura interna do sistema, identificando suas principais componentes (classes), suas características (atributos) e como elas se relacionam entre si. A análise também explora os fundamentos teóricos da modelagem e demonstrará como os casos de uso, que representam as interações do usuário com o sistema, influenciaram a definição das classes e seus relacionamentos.
 
-<h2 id="padroes-analise"> 11.1. Padrões de Análise na Modelagem </h2>
+<h2 id="padroes-analise"> 2. 2. 1. Padrões de Análise na Modelagem </h2>
 
 Para criar o modelo de domínio, utilizamos três principais padrões de análise:
 
@@ -155,7 +155,7 @@ Para criar o modelo de domínio, utilizamos três principais padrões de anális
 
 3.	Reuso ou Modificação de Modelos Existentes: Adaptamos modelos de sistemas de contabilidade ou gestão financeira para o contexto específico do gerenciamento de despesas pessoais. Esse reuso não só acelerou o processo de modelagem, mas também assegurou que o diagrama estivesse alinhado com boas práticas estabelecidas.
 
-<h2 id="analise-classes"> 11.2 Análise das Classes e Atributos </h2>
+<h2 id="analise-classes"> 2. 2. 2. Análise das Classes e Atributos </h2>
 
 •	 Usuário: A classe Usuario é fundamental para a interação com o sistema. Com atributos e métodos voltados para a identificação e autenticação, como realizarCadastro e realizarLogin, ela permite que o usuário se registre e acesse o sistema. Além disso, métodos como criarCategoria e cadastrarDespesa refletem o papel ativo do usuário na gestão de suas finanças.
 
@@ -169,7 +169,7 @@ Para criar o modelo de domínio, utilizamos três principais padrões de anális
 
 •	 Estratégia: A classe Estrategia sugere a aplicação de diferentes algoritmos para gerar gráficos e relatórios, oferecendo uma personalização avançada do sistema conforme as necessidades do usuário.
 
-<h2 id="analise-relacionamentos"> 11.3 Análise dos Relacionamentos </h2>
+<h2 id="analise-relacionamentos"> 2. 2. 3. Análise dos Relacionamentos </h2>
 
 Os relacionamentos entre as classes refletem a dinâmica do sistema:
 
@@ -183,7 +183,7 @@ Os relacionamentos entre as classes refletem a dinâmica do sistema:
 
 •	Usuario-Estratégia: Um usuário pode receber várias estratégias, o que configura uma relação de um-para-muitos.
 
-<h1 id="prototipo">13. Prototipação</h1>
+<h1 id="prototipo"> 2. 3. Prototipação</h1>
 
 • Tela Inicial: Tem o objetivo de direcionar o usuário para a realização de login ou cadastro, contendo dois botões principais para possibilitar o direcionamento. 
 
@@ -304,7 +304,7 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 
 [CLique para acessar no Figma](https://www.figma.com/design/IQNBWrYU5nb5FZN5LUPm1L/GastoCerto?node-id=0-1&t=crhTuhGNe9JaIUIC-1 ) 
 
-<h1 id="tg3-introducao"> 3. TG3 - Introdução </h1>
+<h1 id="tg3-introducao"> 3. Requisitos e Regras de Negócio </h1>
 Este documento inclui requisitos funcionais, não funcionais e regras de negócio, com o propósito de assegurar que os requisitos e regras escolhidos para esse sistema atendam aos objetivos de oferecer uma solução eficiente para o gerenciamento e controle financeiro dos usuários.
 
 <h1 id="funcionais"> 3.1 Requisitos funcionais  </h1>
