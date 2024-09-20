@@ -2,40 +2,55 @@
 
 > TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
 
-[1. Introdução](#introducao)
+[1. 1. Introdução](#introducao)
 
-[2. Oportunidade percebida](#oportunidade-percebida)
+[1. 2. Oportunidade percebida](#oportunidade-percebida)
 
-[3. Justificativa](#justificativa)
+[1. 3. Justificativa](#justificativa)
 
-[4. Descrição do Produto](#descricao-do-produto)
+[1. 4. Descrição do Produto](#descricao-do-produto)
 
-[5. Clientes, Usuários e Demais Envolvidos](#clientes)
+[1. 5. Clientes, Usuários e Demais Envolvidos](#clientes)
 
-[6. Critérios de Qualidade](#criterios)
+[1. 6. Critérios de Qualidade](#criterios)
 
-[7. Diagrama de Caso de Uso](#diagrama)
+[1. 7. Diagrama de Caso de Uso](#diagrama)
 
-[8. Especificação dos Casos de Uso](#especificacao-casos-de-uso)
+[1. 8. Especificação dos Casos de Uso](#especificacao-casos-de-uso)
 
-[9. Resumo dos Casos de Uso](#casos-de-uso-resumo)
+[1. 9. Resumo dos Casos de Uso](#casos-de-uso-resumo)
+
+<br/>
 
 >  TG2 - Modelagem de negócio e prototipação
 
-[10. Diagrama de Classe](#diagrama-classe)
+[2. 1.  Diagrama de Classe](#diagrama-classe)
 
-[11.  Modelagem de Domínio](#padroes-analise)
+[2. 2.  Modelagem de Domínio](#padroes-analise)
 
-  [11. 1.  Padrões de Análise na Modelagem](#padroes-analise)
+[2. 2. 1. Padrões de Análise na Modelagem](#padroes-analise)
 
-  [11. 2.  Análise das Classes e Atributos](#analise-classes)
+[2. 2. 2. Análise das Classes e Atributos](#analise-classes)
 
-  [11. 3.  Análise dos Relacionamentos](#analise-relacionamentos)
+[2. 2. 3. Análise dos Relacionamentos](#analise-relacionamentos)
  
-[12. Prototipação](#prototipo)
+[2. 3. Prototipação](#prototipo)
 
+<br/>
 
-[13. Referências](#referencias)
+>  TG3 - Levantamento e especificação de requisitos
+
+[3.1 Introdução](#tg3-introducao)
+
+[3. 1. 1. Requisitos Funcionais](#funcionais)
+
+[3. 1. 2. Requisitos Não Funcionais](#nao-funcionais)
+
+[3. 2. Regras de Negócio](#regras-de-negocio)
+
+<br/>
+
+[ Referências](#referencias)
 
 <h1 id="introducao"> 1. Introdução </h1>
 O presente documento apresentará uma visão geral do desenvolvimento do GastoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento da renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade econômica.
@@ -289,7 +304,105 @@ Visualizar Despesas: Possibilita uma visão mais detalhada das despesas registra
 
 [CLique para acessar no Figma](https://www.figma.com/design/IQNBWrYU5nb5FZN5LUPm1L/GastoCerto?node-id=0-1&t=crhTuhGNe9JaIUIC-1 ) 
 
-<h1 id="referencias">13. Referências </h1>
+<h1 id="tg3-introducao"> 3. TG3 - Introdução </h1>
+Este documento inclui requisitos funcionais, não funcionais e regras de negócio, com o propósito de assegurar que os requisitos e regras escolhidos para esse sistema atendam aos objetivos de oferecer uma solução eficiente para o gerenciamento e controle financeiro dos usuários.
+
+<h1 id="funcionais"> 3.1 Requisitos funcionais  </h1>
+
+**1. Realizar Cadastro**
+
+* O sistema deve permitir que o usuário crie uma conta inserindo nome, e-mail e senha;
+
+* O sistema deve validar as informações antes de concluir o cadastro;
+
+* O usuário deve receber uma confirmação por e-mail após o cadastro
+
+**2. Realizar Login**
+
+* O sistema deve permitir que o usuário faça login inserindo suas credenciais (nome de usuário e senha);
+
+* O sistema deve verificar as credenciais e autenticar o usuário;
+
+* Se as credenciais estiverem incorretas, o sistema deve exibir uma mensagem de erro e permitir que o usuário tente novamente.
+
+**3. Cadastrar Despesas**
+
+* O sistema deve permitir que o usuário registre despesas, incluindo detalhes como valor, data e categoria;
+
+* Editar e excluir despesas cadastradas;
+
+* As despesas devem ser salvas no banco de dados por diferentes períodos (mensal, anual, customizado) e refletidas nas análises financeiras.
+
+**4. Criar Categorias**
+
+* O sistema deve permitir que o usuário crie categorias personalizadas para organizar suas despesas;
+
+* O usuário pode definir um limite de gastos para cada categoria criada.
+
+**5. Receber Gráficos e Relatórios**
+
+*  O sistema deve gerar relatórios financeiros detalhados e gráficos (barras, setores, linhas) com base nas despesas do usuário;
+
+* O usuário deve ter a possibilidade de personalizar e filtrar os relatórios de acordo com critérios específicos (mensal, anual, por categoria, tipo de gráfico, etc).
+
+*6. *Receber Estratégias**
+
+* O sistema deve fornecer recomendações personalizadas para ajudar o usuário a gerenciar suas finanças, baseadas nos hábitos de gasto e objetivos financeiros, assim identificando desvios.
+
+**7. Receber conteúdo Extra**
+
+* O sistema deve disponibilizar artigos, tutoriais e guias educativos sobre gestão financeira, investimentos e economia;
+
+* Enviar lembretes para pagamentos recorrentes, metas financeiras e limites de gastos;
+
+* Notificar o usuário sobre mudanças importantes nas finanças.
+
+<h1 id="nao-funcionais"> 3.2 Requisitos Não Funcionais  </h1>
+Os requisitos não funcionais descrevem características do sistema que são essenciais para sua qualidade e operação, mas não são funcionalidades diretas:
+
+**1. Segurança**
+
+* Toda utilização do sistema requer autenticação do usuário
+
+* Ao trocar de dispositivo, os usuários devem inserir um código gerado por um token para comprovar sua autenticidade; 
+
+* Para usuários com permissões administrativas, o sistema deve exigir autenticação de duplo fator (2FA);
+
+* Garantir a conformidade com as leis de proteção de dados, como LGPD (Lei Geral de Proteção de Dados).
+
+**2. Usabilidade**
+
+* Design responsivo aplicado a diferentes dispositivos (computadores, tablets, smartphones);
+
+* A interface deve ser intuitiva, com comandos claros, concisos e legíveis a uma distância de um metro, evitando termos técnicos complexos para facilitar a compreensão do usuário;
+
+* Alertas e sinais críticos devem ser informados por sons e/ou sinais visuais.
+
+* Gráficos devem suportar diferentes estilos e modelos para melhor compreensão do usuário. 
+
+**3. Confiabilidade**
+
+* O sistema deve ser capaz de se recuperar de falhas e continuar a operar normalmente (por exemplo, armazenando dados localmente e prosseguindo);
+
+* Implementar tolerância a falhas para garantir a continuidade do serviço, mesmo em caso de problemas no servidor ou na rede
+
+**4. Desempenho**
+
+* O sistema deve ser rápido e responsivo, processando a maioria das ações em menos de dois segundo em 95% do tempo;
+
+* A autorização de operações críticas (como login) deve ser realizada em menos de um minuto em 90% das vezes;
+
+* Resiliência a picos de demanda para atender a muitos usuários simultâneos sem degradação de performance. 
+
+**5. Manutenibilidade**
+
+* O sistema deve lançar versões semestrais com upgrades feitos com base nos feedbacks dos usuários até o momento;
+
+* Deve haver um suporte técnico para monitorar possíveis falhas em produção.
+
+<h1 id="tg3-regras-de-negocio"> 3. 3. Regras de Negócio </h1>
+
+<h1 id="referencias">14. Referências </h1>
 DATAFOLHA: 67% dos brasileiros não fazem reserva financeira. **F. de São Paulo**, São Paulo, 11 de dez. de 2023. Disponível em: <https://icleconomia.com.br/67-dos-brasileiros-nao-fazem-reserva-financeira/ >. Acesso em: 31 de ago. de 2024.
 
 
