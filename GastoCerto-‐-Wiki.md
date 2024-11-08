@@ -435,47 +435,47 @@ Os requisitos não funcionais descrevem como o sistema deve operar - caracterís
 
 _General responsibility assignment software patterns_ - GRASP, consiste em diretrizes para atribuir responsabilidade a classes e objetos em projeto orientado a objetos à medida que este evolui. Os padrões GRASP respondem a algum problema e são um apoio para aplicar o racícinio de projeto de uma maneira metódica, racional e explicável - são aplicados enquanto os diagramas de interação UML são feitos e também na etapa de codificação.
 
-<h1 id="criador"> 4. 2. 1. Criador </h1>
+<h2 id="criador"> 4. 2. 1. Criador </h2>
 
 No diagrama, a responsabilidade de criação de uma nova instância de Despesa é atribuída ao controlador CadastroDespesa, na mensagem 7(<<create>>). O CadastroDespesa instancia Despesa após receber a validação dos dados. 
 <br>
 <br>
 Motivo de Utilização: O padrão Criador sugere que a responsabilidade de criação de um objeto seja atribuída a uma classe que possua uma relação estreita com ele. Neste caso, CadastroDespesa é o responsável pelo fluxo de cadastro e, portanto, está bem posicionado para criar a Despesa após a validação dos dados, garantindo que o objeto Despesa seja criado apenas quando os dados forem válidos para preservar a consistência do sistema.
 
-<h1 id="especialista-informacao"> 4. 2. 2. Especialista na Informação </h1>
+<h2 id="especialista-informacao"> 4. 2. 2. Especialista na Informação </h2>
 
 ValidaDespesa e BancoDados são exemplos de Especialistas na Informação. ValidaDespesa tem o conhecimento necessário para validar os dados (mensagens 5 e 6), enquanto BancoDados é responsável por salvar a Despesa e confirmar o armazenamento (mensagens 8 e 9). 
 <br>
 <br>
 Motivo de Utilização: Segundo o padrão Especialista, a responsabilidade é dada à classe que possui a informação necessária para realizar a tarefa. ValidaDespesa contém a lógica de validação, enquanto BancoDados possui a lógica de persistência de dados. Isso promove clareza e eficiência, pois cada classe lida apenas com informações que conhece.
 
-<h1 id="acoplamento-baixo"> 4. 2. 3. Acoplamento Baixo </h1>
+<h2 id="acoplamento-baixo"> 4. 2. 3. Acoplamento Baixo </h2>
 As classes estão organizadas de forma que cada uma depende apenas do necessário. TelaDespesa interage com CadastroDespesa para iniciar o processo, enquanto o CadastroDespesa coordena as interações entre ValidaDespesa, Despesa e BancoDados. 
 <br>
 <br>
 Motivo de Utilização: Baixo acoplamento significa que as classes têm dependências mínimas entre si, o que facilita a manutenção e modificação do sistema. Cada classe possui um papel específico e não depende diretamente da implementação interna das outras, o que torna o sistema mais modular e fácil de manter.
 
-<h1 id="controlador"> 4. 2. 4. Controlador </h1>
+<h2 id="controlador"> 4. 2. 4. Controlador </h2>
 CadastroDespesa é o controlador do caso de uso de cadastro de despesas. Ele coordena a comunicação entre TelaDespesa, ValidaDespesa, Despesa e BancoDados.
 <br>
 <br>
 Motivo de Utilização: O padrão Controlador recomenda que a responsabilidade de gerenciar o fluxo de uma funcionalidade seja atribuída a uma única classe controladora. CadastroDespesa age como um mediador entre a interface e o back-end, centralizando a lógica do caso de uso, tornando mais simples o gerenciamento do processo para permitir que a TelaDespesa e BancoDados realizem somente suas respectivas responsabilidades sem precisar conhecer o processo por completo.
 
-<h1 id="coesao-alta"> 4. 2. 5. Coesão Alta </h1>
+<h2 id="coesao-alta"> 4. 2. 5. Coesão Alta </h2>
 
 Cada classe no diagrama possui uma responsabilidade clara e específica. TelaDespesa exibe o formulário, ValidaDespesa valida os dados, Despesa representa o objeto a ser salvo e BancoDados lida com o armazenamento. 
 <br>
 <br>
 Motivo de Utilização: Alta coesão significa que uma classe realiza um conjunto de tarefas altamente relacionadas. Isso torna cada classe mais fácil de entender e manter, pois não há responsabilidades dispersas ou não relacionadas
 
-<h1 id="fabricacao"> 4. 2. 6. Fabricação </h1>
+<h2 id="fabricacao"> 4. 2. 6. Fabricação </h2>
 
 ValidaDespesa e BancoDados são exemplos de classes que podem ser consideradas fabricações, pois não representam diretamente conceitos do domínio de negócio, mas encapsulam funcionalidades auxiliares, como validação e armazenamento. 
 <br>
 <br>
 Motivo de Utilização: O padrão Fabricação permite criar classes artificiais que encapsulam funcionalidades de apoio ao sistema. ValidaDespesa e BancoDados ajudam a separar as responsabilidades específicas e deixam o domínio mais limpo, ao mesmo tempo que mantêm o acoplamento baixo e a coesão alta.
 
-<h1 id="indirecao"> 4. 2. 7. Indireção </h1>
+<h2 id="indirecao"> 4. 2. 7. Indireção </h2>
 
 CadastroDespesa atua como uma camada de indireção entre TelaDespesa, ValidaDespesa, Despesa e BancoDados. 
 <br>
