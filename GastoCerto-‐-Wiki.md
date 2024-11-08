@@ -68,7 +68,7 @@
 
 [4. 2. 6. Fabricação](#fabricacao)
 
-[4. 2. 6. Indireção](#indirecao)
+[4. 2. 7. Indireção](#indirecao)
 
 <br/>
 
