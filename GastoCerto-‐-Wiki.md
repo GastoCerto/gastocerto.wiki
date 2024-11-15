@@ -74,7 +74,7 @@
 
 > TG5 - Modularização: Diagrama de componentes
 
-[5. 1. Diagrama de componentes](#digrama-comp)
+[5. 1. Diagrama de componentes](#diagrama-comp)
 
 [5. 2. Descrição do Diagrama](#diagrama-desc)
 
