@@ -78,6 +78,8 @@
 
 [5. 2. Descrição do Diagrama](#diagrama-desc)
 
+<br/> 
+
 [Referências](#referencias)
 
 <h1 id="introducao"> 1. 1. Introdução </h1>
@@ -494,7 +496,7 @@ Motivo de Utilização: O padrão Indireção sugere introduzir uma classe para 
 ![image](https://github.com/user-attachments/assets/5533bd16-584d-4d84-9a05-cf2e03972157)
 
 
-<h1 id="diagrama-comp"> 5. 2. Descrição do Diagrama </h1>
+<h1 id="diagrama-desc"> 5. 2. Descrição do Diagrama </h1>
 
 * SGBD e Autenticador:
 
