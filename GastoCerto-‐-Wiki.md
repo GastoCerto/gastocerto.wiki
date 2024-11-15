@@ -72,7 +72,13 @@
 
 <br/>
 
-[ Referências](#referencias)
+> TG5 - Modularização: Diagrama de componentes
+
+[5. 1. Diagrama de componentes](#digrama-comp)
+
+[5. 2. Descrição do Diagrama](#diagrama-desc)
+
+[Referências](#referencias)
 
 <h1 id="introducao"> 1. 1. Introdução </h1>
 O presente documento apresentará uma visão geral do desenvolvimento do GastoCerto, um software que tem o objetivo de facilitar o controle de finanças e gastos pessoais, disponibilizando funcionalidades que permitem o gerenciamento da renda através do registro de despezas, criação de orçamentos personalizados e relatórios completos, proporcionando uma visão clara e precisa da situação financeira do usuário, a fim de guiá-lo na construção de sua liberdade econômica.
@@ -481,6 +487,42 @@ CadastroDespesa atua como uma camada de indireção entre TelaDespesa, ValidaDes
 <br>
 <br>
 Motivo de Utilização: O padrão Indireção sugere introduzir uma classe para mediar a comunicação entre outras classes, reduzindo o acoplamento entre elas. CadastroDespesa facilita a troca de implementações das classes envolvidas, como ValidaDespesa e BancoDados, tornando o sistema mais flexível e modularizado, pois, caso alguma mudança seja necessária no futuro, ele seja mais adaptável sem muitos impactos.
+
+
+<h1 id="diagrama-comp"> 5. 1. Diagrama de Componentes </h1>
+
+![image](https://github.com/user-attachments/assets/5533bd16-584d-4d84-9a05-cf2e03972157)
+
+
+<h1 id="diagrama-comp"> 5. 2. Descrição do Diagrama </h1>
+
+* SGBD e Autenticador:
+
+ O Autenticador tem a missão de garantir acesso apenas aos usuários que possuem conta cadastrada através de uma verificação no banco de dados, além da segurança e a privacidade dos dados. Sua conexão com todos os outros componentes é essencial para proteger o sistema contra acessos não autorizados. Ao controlar quem pode acessar as informações financeiras, o Autenticador assegura que apenas os usuários legítimos possam visualizar e modificar seus dados, promovendo a integridade do sistema e a confiança dos usuários.
+
+* SGDB e GerenciadorDespesas:
+
+ O SGDB é essencial para o GerenciadorDespesas, pois armazena de forma segura e eficiente todas as informações relacionadas às despesas dos usuários. A interação entre esses dois componentes permite que o GerenciadorDespesas acesse, atualize e consulte os dados financeiros de maneira rápida e precisa. O SGDB, portanto, não apenas guarda os dados, mas facilita o gerenciamento das despesas, garantindo que o sistema funcione de forma integrada e otimizada.
+
+* SGDB e GeradorRelatorios:
+
+ O SGDB é essencial para o funcionamento do GeradorRelatorios, pois armazena todas as informações necessárias para a criação dos relatórios, como dados de despesas e categorias. A interação entre o SGDB e o GeradorRelatorios permite que os dados sejam acessados de forma eficiente, garantindo que os relatórios gerados sejam precisos e atualizados. Assim, o SGDB não apenas armazena os dados, mas também facilita a consulta e manipulação dessas informações, assegurando uma análise financeira detalhada e confiável para o usuário.
+
+* GerenciadorDespesas e GerenciamentoCategoria:
+
+A conexão entre esses dois componentes é fundamental para que o sistema organize de forma estruturada as despesas do usuário. Ao permitir que as despesas sejam associadas a categorias específicas, o Gerenciamento de Categorias fornece a base para uma análise detalhada e contextualizada dos gastos. Essa classificação é essencial para que o Gerenciador de Despesas registre de maneira clara e segmentada as transações, o que, por sua vez, facilita a criação de relatórios e a formulação de estratégias financeiras adequadas ao perfil do usuário.
+
+* GerenciadorDespesas e GeradorEstratégias: 
+
+A interação entre o Gerador de Estratégias e o Gerenciador de Despesas é vital para que o sistema ofereça recomendações financeiras personalizadas. O Gerador de Estratégias analisa os padrões de gastos registrados e, com base nesse histórico, sugere formas de otimizar o orçamento. Por exemplo, ao identificar uma categoria de despesas excessivas, como alimentação fora de casa, o sistema pode sugerir alternativas, como preparar mais refeições em casa. Esse feedback personalizado é um dos principais benefícios do sistema, ajudando o usuário a tomar decisões financeiras mais conscientes.
+
+* GeradorEstratégias e GeradorConteudoExtra:
+
+A conexão entre o GeradorEstratégias e o GeradorConteudoExtra permite que o sistema forneça recomendações financeiras personalizadas junto a conteúdos educativos complementares. O GeradorEstratégias analisa os dados de despesas e cria sugestões para otimizar o orçamento do usuário, enquanto o GeradorConteudoExtra oferece artigos e dicas que aprofundam essas recomendações, ajudando o usuário a implementar as mudanças sugeridas. Juntos, esses componentes não só orientam o usuário em suas finanças, mas também oferecem suporte educacional, criando uma experiência de aprendizado e melhoria contínua.
+
+* GeradorRelatorios e GeradorDashboard:
+
+A conexão entre o GeradorRelatorios e o GeradorDashboard é fundamental para transformar dados financeiros em informações visuais e acessíveis. O GeradorRelatorios fornece os dados analíticos detalhados sobre os gastos do usuário, enquanto o GeradorDashboard utiliza esses relatórios para apresentar uma visão geral de fácil compreensão, como gráficos e indicadores. Essa interação assegura que as informações sejam não apenas organizadas, mas também exibidas de maneira clara e interativa, facilitando a análise e a tomada de decisões financeiras pelo usuário.
 
 
 <h1 id="referencias"> Referências </h1>
