@@ -534,10 +534,10 @@ A conexão entre o GeradorEstratégias e o GeradorConteudoExtra permite que o si
 
 A conexão entre o GeradorRelatorios e o GeradorDashboard é fundamental para transformar dados financeiros em informações visuais e acessíveis. O GeradorRelatorios fornece os dados analíticos detalhados sobre os gastos do usuário, enquanto o GeradorDashboard utiliza esses relatórios para apresentar uma visão geral de fácil compreensão, como gráficos e indicadores. Essa interação assegura que as informações sejam não apenas organizadas, mas também exibidas de maneira clara e interativa, facilitando a análise e a tomada de decisões financeiras pelo usuário.
 
-<h1 id="#diagrama-pct"> 6. 1. Introdução </h1>
+<h1 id="#diagrama-pct"> 6. 1. Diagrama de Pacotes </h1>
+![diagrama_de_pacotes drawio (1)](https://github.com/user-attachments/assets/31bc9cb9-f74d-4581-b585-8dae16a1c453)
 
-
-<h1 id="#diagrama-descc"> 1. 1. Introdução </h1>
+<h1 id="#diagrama-descc"> 6. 2. Descrição do Diagrama </h1>
 
 
 <h1 id="referencias"> Referências </h1>
