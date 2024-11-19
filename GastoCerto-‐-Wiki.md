@@ -80,6 +80,14 @@
 
 <br/> 
 
+> TG6 - Descrição da arquitetura do sistema
+
+[6. 1. Diagrama de Pacotes](#diagrama-pct)
+
+[6. 2. Descrição do Diagrama](#diagrama-descc)
+
+<br/> 
+
 [Referências](#referencias)
 
 <h1 id="introducao"> 1. 1. Introdução </h1>
