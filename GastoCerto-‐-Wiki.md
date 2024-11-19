@@ -536,7 +536,7 @@ A conexão entre o GeradorRelatorios e o GeradorDashboard é fundamental para tr
 
 
 <h1 id="#diagrama-pct"> 6. 1. Diagrama de Pacotes </h1>
-![imagem](https://github.com/user-attachments/assets/602e4039-29b4-4249-b82a-a5cc77f4f019)
+![image](https://github.com/user-attachments/assets/602e4039-29b4-4249-b82a-a5cc77f4f019)
 
 <h1 id="#diagrama-descc">6. 2. Descrição do Diagrama</h1>
  Foi utilizada a arquitetura em camadas para estruturar os pacotes e organizar a lógica do sistema. Essa abordagem divide a aplicação em diferentes níveis de responsabilidade, garantindo maior modularidade, facilidade de manutenção e escalabilidade do sistema. Abaixo, descrevemos as camadas e seus respectivos pacotes:
