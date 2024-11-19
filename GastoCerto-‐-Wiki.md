@@ -534,10 +534,32 @@ A conexão entre o GeradorEstratégias e o GeradorConteudoExtra permite que o si
 
 A conexão entre o GeradorRelatorios e o GeradorDashboard é fundamental para transformar dados financeiros em informações visuais e acessíveis. O GeradorRelatorios fornece os dados analíticos detalhados sobre os gastos do usuário, enquanto o GeradorDashboard utiliza esses relatórios para apresentar uma visão geral de fácil compreensão, como gráficos e indicadores. Essa interação assegura que as informações sejam não apenas organizadas, mas também exibidas de maneira clara e interativa, facilitando a análise e a tomada de decisões financeiras pelo usuário.
 
-<h1 id="#diagrama-pct"> 6. 1. Diagrama de Pacotes </h1>
-![diagrama_de_pacotes drawio (1)](https://github.com/user-attachments/assets/31bc9cb9-f74d-4581-b585-8dae16a1c453)
 
-<h1 id="#diagrama-descc"> 6. 2. Descrição do Diagrama </h1>
+<h1 id="#diagrama-pct"> 6. 1. Diagrama de Pacotes </h1>
+![image](https://github.com/user-attachments/assets/602e4039-29b4-4249-b82a-a5cc77f4f019)
+
+<h1 id="#diagrama-descc">6. 2. Descrição do Diagrama</h1>
+ Foi utilizada a arquitetura em camadas para estruturar os pacotes e organizar a lógica do sistema. Essa abordagem divide a aplicação em diferentes níveis de responsabilidade, garantindo maior modularidade, facilidade de manutenção e escalabilidade do sistema. Abaixo, descrevemos as camadas e seus respectivos pacotes:
+
+* Apresentação: 
+
+Responsável pela interface com o usuário, esta camada inclui pacotes como TelaCadastrarDespesa, TelaRelatorios e TelaDashboard. Esses elementos fornecem a interação visual e funcionalidade de entrada e saída, permitindo que os usuários acessem as funcionalidades do sistema.
+
+* Aplicação: 
+
+Esta camada é onde reside a lógica principal do sistema, incluindo os controladores. Os pacotes ControladorDespesa e ControladorRelatorios gerenciam as ações dos usuários e intermediam a comunicação entre a interface e os objetos de negócio.
+
+* Objetos de Negócio: 
+
+Nesta camada estão os pacotes que modelam as regras de negócio e conceitos centrais, como Categoria, Relatorio e Despesa. Esses elementos encapsulam as regras e dados relacionados às operações financeiras, promovendo a consistência das transações.
+
+* Persistência: 
+
+A camada de persistência cuida da comunicação com o banco de dados, abstraindo as operações de leitura e escrita. Os pacotes DAODespesa e DAOCategoria realizam as interações com os dados, garantindo integridade e eficiência.
+
+* Dados: 
+
+A camada mais baixa é dedicada ao armazenamento físico dos dados. Pacotes como DBDespesa e DBCategoria representam as tabelas do banco de dados, organizando e preservando as informações essenciais do sistema.
 
 
 <h1 id="referencias"> Referências </h1>
